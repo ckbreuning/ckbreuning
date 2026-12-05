@@ -137,7 +137,7 @@ I'm open to **internships, freelance projects and collaborations**. I'd especial
 </p>
 
 <p align="center">
-  <sub><!-- LAST-UPDATED -->Last updated 4 Dec 2026<!-- /LAST-UPDATED --> · cards, graphs and cases refresh daily with GitHub Actions</sub>
+  <sub><!-- LAST-UPDATED -->Last updated 5 Dec 2026<!-- /LAST-UPDATED --> · cards, graphs and cases refresh daily with GitHub Actions</sub>
 </p>
 
 <p align="center">
